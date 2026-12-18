@@ -1,8 +1,9 @@
 // Only our immutable launcher shell is cacheable. Local games never go here.
 const prefix='wasteland-touch-shell-'
-const name=prefix+"fdcf9bc06d52"
-const assets=["NOTICE.txt","app-6c0f4b4fe562.js","app.css?v=1d4a29070ed2","dial.png","fallout-ce-408244b88788.wasm","fallout-ce-b798d94d92de.js","icon-192.png","icon-512.png","index.html","licenses.txt","manifest.webmanifest","fonts/dmsans-latin-ext.woff2","fonts/dmsans-latin.woff2","fonts/spacegrotesk-latin-ext.woff2","fonts/spacegrotesk-latin.woff2"].map(p=>new URL(p,self.registration.scope).href)
+const name=prefix+"d45bc22c6de1"
+const assets=["NOTICE.txt","app-548e6caef498.js","app.css?v=0cd2754805e4","dial.png","fallout-ce-6bfef91aaf26.wasm","fallout-ce-efe450f46a51.js","icon-192.png","icon-512.png","index.html?v=5355ac90ba48","licenses.txt","manifest.webmanifest","fonts/dmsans-latin-ext.woff2","fonts/dmsans-latin.woff2","fonts/spacegrotesk-latin-ext.woff2","fonts/spacegrotesk-latin.woff2"].map(p=>new URL(p,self.registration.scope).href)
 const index=new URL('index.html',self.registration.scope).href
+const cachedIndex=assets.find(path=>path.startsWith(index+'?v='))
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(name)
  await cache.addAll(assets.map(url=>new Request(url,{cache:'reload'})))
@@ -17,7 +18,7 @@ self.addEventListener('fetch',event=>{
  if(req.method!=='GET')return
  const url=new URL(req.url)
  const path=url.origin+url.pathname
- const key=path===self.registration.scope||path===index?index:req.url
+ const key=path===self.registration.scope||path===index?cachedIndex:req.url
  if(!assets.includes(key))return
  event.respondWith(caches.open(name).then(c=>c.match(key)).then(hit=>hit||fetch(req)))
 })

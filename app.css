@@ -563,3 +563,65 @@ article h3{color:var(--gold)}
 @media(max-width:720px){.field,.trait{gap:2px}.editTabs button,.fieldName,.trait>button:last-child{font-size:15px}.field b{min-width:34px;font-size:16px}.fieldName{padding-inline:3px}.editNote{font-size:15px}.trait .ico{width:17px}}
 @media(max-width:600px){.editGrid{grid-template-columns:1fr}.builder .invHead .primary{padding:7px}.builder .invHead h2{font-size:18px}.builder .invHead .primary .ico,.identity .name .ico{display:none}.builder .invHead{gap:5px}.editTabs{gap:4px}.editTabs button{padding-inline:3px;font-size:13px}.identity button{padding:6px}}
 
+#deck:is([data-mode=trade],[data-mode=useOn],[data-mode=about]) #view{visibility:hidden}
+.shop{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto minmax(0,1fr);height:100%}
+.shop .invHead>button:last-child{margin-left:auto}
+.shopSide{min-height:0;display:flex;flex-direction:column;padding:0 10px var(--b) var(--l)}
+.shopSide:last-child{padding:0 var(--r) var(--b) 10px;border-left:1px solid var(--line)}
+.price{display:flex;justify-content:space-between;font-size:var(--text);font-weight:680;gap:8px;padding:8px 0}
+.price strong{color:var(--gold)}
+.price .ico{width:18px}
+.offer{border-bottom:1px solid #967332;margin-bottom:8px}
+.tradeList .entry>.ico{width:19px;margin-left:auto}
+.tradeList .entry img{width:42px}
+.tradeList .entry b{white-space:nowrap}
+.tradeList .entry{min-height:51px;font-size:var(--body)}
+#topic,#qty{background:#0d1510;border:1px solid #749479;height:48px;color:var(--paper);font:550 18px DM,sans-serif;user-select:text;-webkit-user-select:text;padding:6px 12px;border-radius:9px;min-width:0;flex:1;pointer-events:auto}
+.quantity{display:flex;align-items:center;gap:10px;margin-block:14px}
+.quantity #qty{width:94px;flex:none}
+.quantity #qtySlider{flex:1;min-width:50px}
+.quantity+.operations,.traits+.operations{margin-top:14px;padding-top:12px}
+.askBox{position:absolute;inset:var(--t) var(--r) var(--b) var(--l);display:flex;justify-content:center;align-items:center}
+.speaker .row{justify-content:center;gap:5px;flex-wrap:wrap}
+.speaker .row button:first-child{padding-inline:6px}
+.speaker{padding-top:2px;gap:8px}
+@media (max-width:825px),(max-height:350px){
+ .speaker .row button:first-child span{display:none}
+ .speaker .row button{width:44px;height:44px}
+ .speaker .row{gap:4px}
+ .speaker h2{font-size:21px}
+}
+@media(max-width:720px){
+ .speaker .row [data-a=log]{display:none}
+}
+
+
+/* Large labels and entrances sit beside CE's live, pannable travel map. */
+#deck:is([data-mode=town],[data-mode=travel]){
+ --atlas:min(62vw,calc(var(--l) + 60px + 102dvh));
+ --split:min(var(--atlas),calc(100% - var(--r) - 255px));
+}
+#deck:is([data-mode=town],[data-mode=travel]) #view{
+ inset:var(--t) calc(100% - var(--split)) var(--b) calc(var(--l) + 54px);
+ border-radius:12px;background:#060a08;box-shadow:0 0 0 1px var(--line)
+}
+.atlas{position:absolute;inset:var(--t) var(--r) var(--b) calc(var(--split) + 14px);display:flex;flex-direction:column;gap:8px}
+.atlas h2{color:var(--paper);font:700 clamp(21px,6dvh,28px)/1.1 var(--display)}
+.atlas time{font-weight:620;font-size:max(15px,var(--body));font-variant-numeric:tabular-nums;color:var(--mint)}
+.atlas header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:3px 10px}
+.destinations{flex:1;padding:2px 3px 6px 0}
+.destinations h3{margin:12px 0 8px;font-size:var(--body);color:var(--muted)}
+.destinations button,.enRoute{display:flex;gap:10px;width:100%;margin-bottom:7px;justify-content:flex-start;align-items:center;text-align:left;font-size:var(--text);min-height:48px}
+.enRoute{color:var(--mint);padding:10px 12px;border:1px solid #6f8b70;border-radius:10px;background:#203528}
+.atlasSwitch{color:var(--gold);flex-shrink:0;margin-bottom:2px}
+@media (orientation:portrait){
+ #deck:is([data-mode=town],[data-mode=travel]) #view{inset:calc(54px + var(--t)) var(--r) 48% var(--l)}
+ .atlas{inset:54% var(--r) var(--b) var(--l)}
+}
+@media(max-width:898px) and (orientation:landscape){
+ .speaker .row button:first-child span{display:none}
+ .speaker .row button{width:44px}
+}
+
+.operations button.sq{flex:0 0 46px;padding:0}
+@media (max-width:735px){.operations .sq .ico{display:block}}
