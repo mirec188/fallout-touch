@@ -1,0 +1,7 @@
+{
+  "name":"Fallout na dotyk", "short_name":"Na dotyk",
+  "description":"Mobilný spúšťač pre vlastnú kópiu Fallout 1.",
+  "lang":"sk", "start_url":"./", "scope":"./", "display":"standalone", "orientation":"landscape",
+  "background_color":"#141b1a","theme_color":"#141b1a",
+  "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]
+}
