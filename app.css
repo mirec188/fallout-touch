@@ -161,6 +161,21 @@ progress::-webkit-progress-value{background:var(--gold);border-radius:8px}
 .status{top:0;gap:6px;padding:var(--t) var(--r) 0 var(--l);text-shadow:0 1px 2px #0007}
 .status>*{flex-shrink:0}
 .status .spacer{flex:1}
+.status.fighting{container-type:inline-size;flex-wrap:wrap}
+.endCombat{color:var(--mint);border-color:#86c592a6;min-height:44px;padding:6px 12px;font-size:16px;gap:7px;white-space:nowrap}
+.endCombat .ico{width:19px}
+@container (max-width:785px){
+ .fighting .aim,.fighting .endCombat,.fighting .life,.fighting .ap{padding-inline:7px;gap:4px}
+}
+@container (max-width:700px){
+ .fighting .aim{padding:0;width:44px;min-height:44px}
+ .fighting .aim span{display:none}
+}
+@container (max-width:635px){
+ .fighting .endCombat{font-size:15px;padding-inline:8px}
+ .fighting .endCombat .ico{display:none}
+ .fighting [data-a=zoom]{display:none}
+}
 .status .sq,.life,.ap{height:44px;min-height:44px}
 .status .sq{width:44px}
 .life,.ap{display:flex;align-items:center;gap:6px;padding:0 12px;border-radius:11px;overflow:hidden;font:600 16px/1 var(--display);font-variant-numeric:tabular-nums;position:relative}
