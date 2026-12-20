@@ -97,6 +97,7 @@ h1 span{
 .low .ico{width:19px}
 .credit{padding-top:10px;border-top:1px solid #ffffff24;font-size:13px;font-weight:500;line-height:1.4;color:#adb6a6}
 .credit a{color:var(--paper);padding:10px 0}
+article a[href="navod/"]{display:inline-block;color:var(--gold);padding:8px 0;font-weight:700;text-underline-offset:3px}
 .warming,.curtain,#rotate{display:flex;align-items:center;justify-content:center;position:absolute;inset:0;gap:16px;flex-direction:column;text-align:center;padding:12px var(--r) 12px var(--l);background:radial-gradient(ellipse at 50% 40%,#293329,#101614 70%)}
 .spinner{width:clamp(72px,calc(28 * var(--vh)),136px);border-radius:50%;animation:turn 12s linear infinite}
 @keyframes turn{to{transform:rotate(360deg)}}

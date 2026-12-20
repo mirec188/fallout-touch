@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153338">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Ako hrať Fallout 1 na iPhone | Fallout na dotyk</title>
+  <meta name="description" content="Priprav si vlastnú kópiu Fallout 1 z GOG na Macu alebo vo Windowse. Skontroluj ZIP, pridaj spúšťač na plochu iPhonu a zahraj si aj offline.">
+  <meta property="og:locale" content="sk_SK">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ako hrať Fallout 1 na iPhone">
+  <meta property="og:description" content="Slovenský návod od vlastnej kópie z GOG po prvú hru. Dotykové ovládanie, hranie offline aj záloha pozícií.">
+  <meta property="og:image" content="https://mirec188.github.io/fallout-touch/navod/spustac.jpg">
+  <meta property="og:image:alt" content="Úvodná obrazovka spúšťača Fallout na dotyk">
+  <meta property="og:image:width" content="1688">
+  <meta property="og:image:height" content="780">
+  <meta property="og:url" content="https://mirec188.github.io/fallout-touch/navod/">
+  <link rel="canonical" href="https://mirec188.github.io/fallout-touch/navod/">
+  <link rel="icon" href="../icon-192.png">
+  <link rel="stylesheet" href="navod.css?v=dc220377932d">
+  <script type="module" src="navod.js?v=422cd7ae91e7"></script>
+</head>
+<body>
+  <a class="skip" href="#zip">Preskočiť na postup</a>
+  <header id="uvod">
+    <div class="top wrap">
+      <a class="brand" href="../"><img src="../icon-192.png" alt="" width="40" height="40">Fallout na dotyk</a>
+      <nav aria-label="Rýchle odkazy">
+        <a href="#ovladanie">Ovládanie</a>
+        <a href="#zalohy">Pozície</a>
+        <a href="#pomoc">Pomoc</a>
+        <button id="share" type="button" aria-label="Zdieľať návod" hidden><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-share"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 2v13" />
+  <path d="m16 6-4-4-4 4" />
+  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
+</svg> <span>Zdieľať<span class="full-label"> návod</span></span></button>
+      </nav>
+      <div id="shared" role="status"></div>
+    </div>
+    <div class="hero wrap">
+      <div class="lead">
+        <h1>Ako hrať Fallout&nbsp;1 na&nbsp;iPhone</h1>
+        <p>Na počítači si pripravíš ZIP z vlastnej anglickej kópie hry z <a href="https://www.gog.com/en/game/fallout">GOG</a>. Na iPhone ho stačí raz načítať. Potom môžeš hrať aj offline.</p>
+        <div class="actions">
+          <a class="button gold" href="#zip"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-archive"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v11.5" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M8 12v-1" />
+  <path d="M8 18v-2" />
+  <path d="M8 7V6" />
+  <circle cx="8" cy="20" r="2" />
+</svg> Pripraviť ZIP</a>
+          <a class="play" href="../"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-play"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg> Otvoriť spúšťač</a>
+        </div>
+      </div>
+      <a class="device" href="../" aria-label="Otvoriť spúšťač Fallout na dotyk">
+        <img src="spustac.jpg" width="1688" height="780" alt="Na úvodnej obrazovke vidíš číslo 13 a žlté tlačidlo Vybrať ZIP.">
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <aside>
+      <nav class="contents" aria-label="Obsah návodu">
+        <a href="#zip">Herný ZIP</a>
+        <a href="#kontrola">Kontrola ZIPu</a>
+        <a href="#iphone">Prvý štart</a>
+        <a href="#ovladanie">Ovládanie</a>
+        <a href="#zalohy">Pozície<span class="full-label"> a zálohy</span></a>
+        <a href="#pomoc">Pomoc</a>
+      </nav>
+      <div class="qr">
+        <a href="../"><img width="146" height="146" src="qr.png" alt="QR kód vedúci priamo na spúšťač"></a>
+        <p>Namier na kód fotoaparát iPhonu a otvor <a href="../">spúšťač</a> v Safari.</p>
+      </div>
+    </aside>
+    <article>
+      <section id="zip">
+        <h2><span class="step">1</span> Priprav si herný ZIP</h2>
+        <p>Spúšťač je zadarmo. Každý hráč potrebuje vlastnú kópiu <a href="https://www.gog.com/en/game/fallout">prvého Falloutu</a>. Vyber, kde máš hru.</p>
+        <nav class="choices" aria-label="Príprava ZIPu">
+          <a href="#windows">Windows</a>
+          <a href="#mac">Mac</a>
+          <a href="#hotovo">Mám ZIP</a>
+        </nav>
+
+        <div id="windows" class="platform">
+          <h3>Windows</h3>
+          <ol>
+            <li>Nainštaluj Fallout 1 v angličtine. V knižnici GOG Galaxy klikni pravým tlačidlom na hru a vyber <strong>Manage installation → Show folder</strong>. Pri samostatnej inštalácii otvor priečinok hry v Prieskumníkovi.</li>
+            <li>Na ploche vytvor priečinok <code>Fallout</code>. Skopíruj doň <strong>MASTER.DAT</strong>, <strong>CRITTER.DAT</strong> a celý priečinok <strong>DATA</strong>.</li>
+            <li>Klikni pravým na nový priečinok a vyber kompresiu do ZIPu. V staršej ponuke hľadaj <strong>Odoslať kam → Komprimovaný priečinok (ZIP)</strong>. <a href="https://support.microsoft.com/sk-sk/windows/experience/storage-filemanagement/zip-and-unzip-files">Pomoc pre Windows</a></li>
+          </ol>
+        </div>
+        <div id="mac" class="platform">
+          <h3>Mac</h3>
+          <ol>
+            <li>Nainštaluj anglický Fallout 1 z GOG. Ak máš v Aplikáciách <code>Fallout.app</code>, vo Finderi stlač <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>G</kbd>, vlož cestu a potvrď ju klávesom Enter.
+              <div class="path"><code id="mac-path">/Applications/Fallout.app/Contents/Resources/game/Fallout.app/Contents/Resources/drive_c/GOG Games/Fallout</code>
+                <button type="button" id="copy-path" hidden><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-copy"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg> Kopírovať cestu</button>
+                <span id="copied" role="status"></span>
+              </div>
+              <details class="locate">
+                <summary>Finder priečinok nenašiel</summary>
+                <p>V priečinku s nainštalovanou hrou klikni pravým na <strong>Fallout.app → Zobraziť obsah balíka</strong> (<i>Show Package Contents</i>). Otvor <code>Contents → Resources → game</code>. Vo vnútri klikni pravým na druhý <strong>Fallout.app</strong> a znova zobraz obsah balíka.</p>
+                <p>Pokračuj cez <code>Contents → Resources → drive_c → GOG Games → Fallout</code>. Pri inom rozložení hľadaj priečinok s oboma súbormi <code>.DAT</code>. Hru na Macu nemusíš spúšťať.</p>
+              </details>
+            </li>
+            <li>Na ploche vytvor priečinok <code>Fallout</code>. Skopíruj doň <strong>MASTER.DAT</strong>, <strong>CRITTER.DAT</strong> a celý priečinok <strong>DATA</strong>.</li>
+            <li>Klikni pravým na tento nový priečinok a vyber <strong>Stlačiť</strong> (<i>Compress</i>). <a href="https://support.apple.com/sk-sk/guide/mac-help/mchlp2528/mac">Pomoc pre Finder</a></li>
+          </ol>
+        </div>
+        <div id="hotovo" class="platform">
+          <h3>Mám ZIP</h3>
+          <p>Ak už máš herný ZIP z vlastnej inštalácie, môžeš <a href="#iphone">prejsť rovno na iPhone</a>. Ak si nie si istý obsahom, skontroluj ho nižšie.</p>
+        </div>
+
+        <div id="kontrola">
+          <div class="archive">
+            <h3><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-archive"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v11.5" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M8 12v-1" />
+  <path d="M8 18v-2" />
+  <path d="M8 7V6" />
+  <circle cx="8" cy="20" r="2" />
+</svg> Fallout.zip</h3>
+            <ul>
+              <li><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+</svg> <code>MASTER.DAT</code></li>
+              <li><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+</svg> <code>CRITTER.DAT</code></li>
+              <li><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-folder"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+</svg> <code>DATA</code> <span>aj s obsahom</span></li>
+            </ul>
+          </div>
+          <div class="check">
+            <h3>Sedí obsah ZIPu?</h3>
+            <p>Oba súbory .DAT patria vedľa priečinka DATA. Skúšaný ZIP mal približne 536 MB, po rozbalení hra zabrala 574 MB. Veľkosť sa môže líšiť.</p>
+            <div id="inspector" hidden>
+              <input type="file" id="zip-file" accept=".zip,application/zip" hidden>
+              <button type="button" id="check" class="button"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-check"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="m9 15 2 2 4-4" />
+</svg> Skontrolovať ZIP</button>
+              <p class="small">Voliteľná kontrola číta iba názvy a veľkosti položiek v zariadení. Nič sa neodosiela ani neukladá.</p>
+            </div>
+          </div>
+          <div id="result" role="status"></div>
+        </div>
+        <p class="note">Voľba <strong>Download ZIP</strong> na GitHube stiahne iba spúšťač. Potrebuješ súbory nainštalovanej hry. Inštalátor <code>.exe</code> ani dáta z Fallout 2 či Tactics nefungujú.</p>
+      </section>
+
+      <section id="iphone">
+        <h2><span class="step">2</span> Pridaj spúšťač na plochu</h2>
+        <ol>
+          <li>Prenes <strong>Fallout.zip</strong> cez iCloud Drive alebo z Macu cez AirDrop. V iPhone ho ulož v apke <strong>Súbory</strong>. Ak vidíš oblak, najprv ZIP stiahni do zariadenia. <strong>Nechaj ho zabalený.</strong></li>
+          <li>V Safari otvor <a href="../">spúšťač s číslom 13</a>. Ak si tento návod otvoril v četovacej apke, otvor odkaz v bežnom okne Safari.</li>
+          <li>Na obrazovke s tlačidlom <strong>Vybrať ZIP</strong> otvor <strong><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-share"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 2v13" />
+  <path d="m16 6-4-4-4 4" />
+  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
+</svg> Zdieľať → Pridať na plochu</strong>. Ak vidíš voľbu <strong>Otvoriť ako webovú apku</strong>, nechaj ju zapnutú a ťukni na <strong>Pridať</strong>. <a href="https://support.apple.com/sk-sk/guide/iphone/iphea86e5236/ios">Postup od Apple</a></li>
+        </ol>
+        <div class="launch">
+          <img width="64" height="64" src="../icon-192.png" alt="Ikona Na dotyk so žltým číslom 13">
+          <p><strong>ZIP vyber až po otvorení ikony Na dotyk.</strong> Safari a ikona na ploche môžu mať samostatné dáta aj uložené pozície.</p>
+        </div>
+        <a class="button" href="../"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-play"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg> Otvoriť spúšťač</a>
+      </section>
+
+      <section id="hra">
+        <h2><span class="step">3</span> Spusť prvú hru</h2>
+        <ol>
+          <li>Otvor ikonu <strong>Na dotyk</strong> na ploche, otoč iPhone na šírku a ťukni na <strong>Vybrať ZIP</strong>. V Súboroch vyber <strong>Fallout.zip</strong>.</li>
+          <li>Pri prvom spustení zostaň online a nechaj apku v popredí. Načítanie môže chvíľu trvať. Ak sa po importe objaví tlačidlo <strong>Spustiť hru</strong>, ťukni naň.</li>
+          <li>V ponuke vyber <strong>Nová hra</strong>. Môžeš začať rovno s Maxom alebo šípkami vybrať inú postavu. Ťukni na <strong>Hrať</strong>.</li>
+        </ol>
+        <p>Keď máš uloženú pozíciu, nabudúce otvor tú istú ikonu a zvoľ <strong>Spustiť hru → Pokračovať</strong>. Keď spúšťač oznámi, že môžeš hrať aj offline, vyskúšaj ho v režime lietadlo.</p>
+      </section>
+
+      <section id="ovladanie">
+        <h2>Ovládanie prstami</h2>
+        <p>Rozhranie je po slovensky. Dialógy, názvy predmetov a pôvodné herné okná používajú angličtinu z tvojej kópie hry.</p>
+        <dl>
+          <dt><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-pointer"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M22 14a8 8 0 0 1-8 8" />
+  <path d="M18 11v-1a2 2 0 0 0-2-2 2 2 0 0 0-2 2" />
+  <path d="M14 10V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1" />
+  <path d="M10 9.5V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v10" />
+  <path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+</svg> Ťuknutie</dt><dd>Ťukni na zem a postava vyrazí. V režime <strong>Auto</strong> ťuknutím oslovíš človeka alebo použiješ predmet.</dd>
+          <dt><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-hand"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" />
+  <path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" />
+  <path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" />
+  <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+</svg> Podržanie</dt><dd>Podrž prst nad predmetom alebo postavou a vyber akciu. Ak chceš iba prejsť okolo, zvoľ <strong>Auto → Vždy ísť</strong>.</dd>
+          <dt><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-locate-fixed"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="2" x2="5" y1="12" y2="12" />
+  <line x1="19" x2="22" y1="12" y2="12" />
+  <line x1="12" x2="12" y1="2" y2="5" />
+  <line x1="12" x2="12" y1="19" y2="22" />
+  <circle cx="12" cy="12" r="7" />
+  <circle cx="12" cy="12" r="3" />
+</svg> Kamera</dt><dd>Potiahni mapu jedným prstom. Dvoma prstami ju priblíž. Terčík hore vráti kameru na tvoju postavu.</dd>
+          <dt><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-backpack"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" />
+  <path d="M8 10h8" />
+  <path d="M8 18h8" />
+  <path d="M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6" />
+  <path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2" />
+</svg> Batoh</dt><dd>Vyber zbraň a vlož ju do aktívnej ruky. Ťukni na jej názov a potom na cieľ. Tlačidlom <strong>Režim</strong> prepni útok alebo nabíjanie.</dd>
+          <dt><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-flag"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" />
+</svg> Boj</dt><dd>Keď minieš akčné body (AP), stlač <strong>Ťah</strong>. Ak už nehrozí nebezpečenstvo, zvoľ hore <strong>Ukončiť boj</strong>. Túto voľbu nájdeš aj pod <strong>Viac</strong>.</dd>
+          <dt><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-coins"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" />
+  <path d="M15 6h1v4" />
+  <path d="m6.134 14.768.866-.5 2 3.464" />
+  <circle cx="16" cy="8" r="6" />
+</svg> Obchod</dt><dd>V rozhovore ťukni na mince, vyber predmet a počet. Skontroluj obe strany ponuky a zvoľ <strong>Vymeniť</strong>.</dd>
+          <dt><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-type"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 4v16" />
+  <path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2" />
+  <path d="M9 20h6" />
+</svg> Väčšie písmo</dt><dd>V <strong>Nastaveniach</strong> zvýš <strong>Veľkosť textu</strong> až na 135 %. Pôvodné okná zväčšíš dvoma prstami. Pod tromi bodkami nájdeš aj klávesnicu a pravý klik.</dd>
+        </dl>
+      </section>
+
+      <section id="zalohy">
+        <h2>Pozície a zálohy</h2>
+        <p>Spúšťač spracúva hru aj pozície v zariadení. Automaticky ich neprenáša medzi telefónmi. Pred vymazaním dát stránky alebo výmenou telefónu si odlož zálohu.</p>
+        <h3>Uloženie hry</h3>
+        <p>Vpravo hore otvor <strong><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-menu"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg> Herná ponuka → Uložiť</strong>. Vyber miesto a počkaj na potvrdenie. Až potom hru zavri.</p>
+        <h3>Stiahnutie zálohy</h3>
+        <p>Po uložení otvor <strong>Súbory a zálohy → Stiahnuť zálohu</strong>. Súbor <code>Fallout-pozicie-….zip</code> si ulož mimo apky. Obsahuje tvoj postup. Samotnú hru máš v pôvodnom <code>Fallout.zip</code>.</p>
+        <h3>Obnova aj na novom iPhone</h3>
+        <p>Na novom telefóne najprv <a href="#iphone">pridaj spúšťač na plochu</a>. Otvor ho z ikony. Pred spustením hry zvoľ <strong>Súbory a zálohy → Obnoviť zo ZIPu</strong> a vyber zálohu pozícií. Skontroluj, ktoré miesta sa prepíšu, a potvrď <strong>Obnoviť</strong>. Ak hra ešte chýba, pridaj cez <strong>Vybrať ZIP</strong> pôvodný herný archív.</p>
+      </section>
+
+      <section id="pomoc">
+        <h2>Časté otázky</h2>
+        <details><summary>Mám iba iPhone a účet na GOG. Stačí to?</summary>
+          <p>Na prvú prípravu potrebuješ prístup k súborom nainštalovanej hry. Najjednoduchšie je vytvoriť ZIP na počítači. S hotovým ZIPom už zvládneš <a href="#iphone">zvyšok na iPhone</a>.</p>
+        </details>
+        <details><summary>Kde je v Safari možnosť Pridať na plochu?</summary>
+          <p>Uisti sa, že si v Safari na <a href="../">stránke spúšťača</a> s tlačidlom Vybrať ZIP. Otvor ponuku stránky a zvoľ <strong>Zdieľať</strong>. Ak voľba chýba, na konci zoznamu otvor <strong>Upraviť akcie</strong> a pridaj ju.</p>
+        </details>
+        <details><summary>ZIP sa rozbalil alebo ho aplikácia odmieta</summary>
+          <p>V Súboroch hľadaj súbor končiaci na <code>.zip</code>. Ak máš už len rozbalený priečinok so správnym obsahom, podrž na ňom prst a vyber kompresiu. <a href="#kontrola">Over obsah ZIPu</a>. Oba súbory .DAT musia byť v tom istom priečinku. Použi bežný ZIP bez hesla.</p>
+        </details>
+        <details><summary>Načítanie sa zastavilo</summary>
+          <p>Skontroluj voľné miesto na ZIP aj rozbalené dáta hry. Nechaj súbor úplne stiahnuť z cloudu, zatvor ostatné karty s hrou a skús to znova v popredí. Ak máš pozície, pred zásahom do dát webu si <a href="#zalohy">stiahni zálohu</a>.</p>
+        </details>
+        <details><summary>Prečo mi chýbajú pozície alebo hra znovu pýta ZIP?</summary>
+          <p>Skús pôvodnú ikonu alebo ten istý prehliadač a profil, v ktorom si hral. Medzi nimi prenesieš postup <a href="#zalohy">cez zálohu</a>. Pri vymazaní dát webu alebo nedostatku miesta môžeš o lokálne dáta prísť.</p>
+        </details>
+        <details><summary>Po poslednom protivníkovi stále vidím AP</summary>
+          <p>Ťukni hore na <strong>Ukončiť boj</strong>. Ak ešte hrozí nebezpečenstvo, hra ťa upozorní. Tlačidlo <strong>Ťah</strong> iba odovzdá ťah ostatným.</p>
+        </details>
+        <details><summary>Ako získam aktualizáciu?</summary>
+          <p>Ulož hru a stiahni si zálohu. Otvor spúšťač s pripojením na internet, nechaj ho načítať a zatvor všetky karty s hrou aj apku. Znova ju otvor z tej istej ikony. Verziu nájdeš dolu na úvodnej obrazovke.</p>
+        </details>
+        <details><summary>Môžem hrať aj priamo v prehliadači?</summary>
+          <p>Áno. V bežnom okne otvor <a href="../">spúšťač</a> a vyber svoj herný ZIP. Ovládanie je navrhnuté pre dotykový displej iPhonu na šírku. Ak neskôr prejdeš na ikonu na ploche, nezabudni preniesť aj pozície.</p>
+        </details>
+        <details><summary>Čo poslať kamarátovi?</summary>
+          <p>Pošli mu <a href="./">odkaz na tento návod</a> alebo <a href="karta.jpg" download="Fallout-na-dotyk.jpg">stiahni obrázok s QR kódom na návod</a>. Každý hráč si pripraví archív z vlastnej kópie hry. Herný ZIP aj zálohy pozícií si nechaj u seba.</p>
+        </details>
+      </section>
+      <div class="end">
+        <a class="button" href="../"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-play"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg> Otvoriť spúšťač</a>
+        <a href="#uvod">Späť hore <svg aria-hidden="true" focusable="false"
+  class="lucide lucide-arrow-up"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+</svg></a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Fallout na dotyk je neoficiálny, nekomerčný projekt založený na <a href="https://github.com/alexbatalov/fallout1-ce">Fallout Community Edition</a>. Herné dáta si každý hráč pridáva sám.</p>
+      <nav aria-label="O projekte"><a href="https://github.com/mirec188/fallout-touch#readme">GitHub</a> <a href="../NOTICE.txt">O projekte</a> <a href="../licenses.txt">Licencie</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
